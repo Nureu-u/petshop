@@ -1,10 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: THANH CHUYEN TRANG dung chung cho cac bang
-   File    : views/admin/layout/pagination.php
-   Dung boi : duoc "require" vao cac view khac (xem cac dong require trong views/admin/).
-   CSS      : public/css/admin-ui.css, nhom [13] BANG DANH SACH, NHAN TRANG THAI VA PHAN TRANG.
-   ============================================================================== */
+/* View: Thanh chuyen trang dung chung cho cac bang */
 ?>
 <?php if (($result['pages'] ?? 1) > 1): ?>
     <nav class="pg">

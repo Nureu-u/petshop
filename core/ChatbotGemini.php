@@ -1,19 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   CORE: GOI GOOGLE GEMINI (nhung vector + sinh cau tra loi)
-   File    : core/ChatbotGemini.php
-   Duoc dung boi: models/Chatbot.php
-   Khoa API lay tu config/config.local.php (khong commit) hoac bien moi truong GEMINI_API_KEY:
-     'gemini' => ['api_key' => '...']
-   Cac tuy chon khac (deu co the bo trong):
-     chat_model  mac dinh 'gemini-flash-latest'
-     embed_model mac dinh 'gemini-embedding-001'
-     embed_dim   mac dinh 768
-     verify_ssl  mac dinh true (chi dat false khi chay thu tren may ca nhan bi loi chung chi SSL cua XAMPP)
-   Moi ham loi tra ve null va ghi ly do vao lastError(), khong lam trang bi vo.
-   ============================================================================== */
+/* Core: Goi google gemini */
 final class ChatbotGemini
 {
     private const BASE = 'https://generativelanguage.googleapis.com/v1beta/';

@@ -1,13 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: HO SO CUA TOI (thong tin ca nhan + doi mat khau)
-   File    : views/admin/profile/index.php
-   Dia chi  : ?r=admin/profile
-   Controller: controllers/AdminProfileController.php  (ham index)
-   CSS      : public/css/admin-ui.css, nhom [5] HANG TIEU DE CUA TRANG; [7] THE TRANG; [10] NUT
-           BAM; [12] FORM NHAP LIEU.
-   Cac khoi: 2 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Ho so cua toi */
 ?>
 <?php
 /** @var array $user @var array $old @var array $errors @var array $pwErrors */

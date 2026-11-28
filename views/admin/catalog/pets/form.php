@@ -1,13 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: THEM / SUA THU CUNG
-   File    : views/admin/catalog/pets/form.php
-   Dia chi  : ?r=admin/manage/pets/form
-   Controller: controllers/AdminPetController.php  (ham form)
-   CSS      : public/css/admin-ui.css, nhom [5] HANG TIEU DE CUA TRANG; [7] THE TRANG; [10] NUT
-           BAM; [12] FORM NHAP LIEU; [14] CHI TIET DON HANG VA CAC KHOI PHU.
-   Cac khoi: 2 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Them / sua thu cung */
 ?>
 <?php
 /** @var ?array $pet @var array $old @var array $errors @var array $cats */

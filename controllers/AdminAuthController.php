@@ -3,15 +3,8 @@ declare(strict_types=1);
 
 require_once BASE_PATH . '/core/AdminView.php';
 
-/* ==============================================================================
-   CONTROLLER: DANG NHAP / DANG XUAT
-   File    : controllers/AdminAuthController.php
-   Moi ham cong khai (public) la mot trang hoac mot thao tac. Bang duong dan (nam trong index.php):
-     ?r=admin/login, ?r=auth/login            -> login() -> hien thi views/admin/auth/login.php
-     ?r=admin/logout                          -> logout()
-   Dung cua TV3: Auth (chi goi, khong sua code cua TV3).
-   ============================================================================== */
-/** Dang nhap / dang xuat RIENG cho khu quan tri (admin) cua TV5 (dung lai Auth cua TV3, khong sua file TV3). */
+/* Controller: Dang nhap / dang xuat */
+/** Dang nhap / dang xuat RIENG cho khu quan tri (admin). */
 final class AdminAuthController
 {
     /** Thay cho Auth::requireAdmin(): chua dang nhap thi chuyen toi trang dang nhap admin. */

@@ -3,13 +3,8 @@ declare(strict_types=1);
 
 require_once BASE_PATH . '/core/AdminView.php';
 
-/* ==============================================================================
-   CONTROLLER: DOI NGON NGU VI / EN
-   File    : controllers/AdminCommonController.php
-   Moi ham cong khai (public) la mot trang hoac mot thao tac. Bang duong dan (nam trong index.php):
-     ?r=admin/lang                            -> lang()
-   ============================================================================== */
-/** Viec chung cua khu quan tri TV5: doi ngon ngu. */
+/* Controller: Doi ngon ngu vi / en */
+/** Viec chung cua khu quan tri: doi ngon ngu. */
 final class AdminCommonController
 {
     public function lang(): void

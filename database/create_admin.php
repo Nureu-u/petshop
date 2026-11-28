@@ -1,14 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/**
- * Tạo tài khoản admin từ dòng lệnh (không để mật khẩu trong file SQL).
- * php database/create_admin.php admin@petshop.local "Quản trị viên" "MatKhau-It-Nhat-8-Ky-Tu"
- * 
- * Cách chạy: 
- * Vào CMD chạy cd /d "DÁN_ĐƯỜNG_DẪN_VÀO_ĐÂY", thư mục chứa petshop, ví dụ: cd /d "C:\xampp\htdocs\petshop"
- * "C:\xampp\php\php.exe" database/create_admin.php email "họ tên" "mật khẩu"
- */
+/** Tạo tài khoản admin từ dòng lệnh: php database/create_admin.php <email> "<họ tên>" <mật khẩu> */
 if (PHP_SAPI !== 'cli') {
     exit('Chỉ chạy từ dòng lệnh.');
 }

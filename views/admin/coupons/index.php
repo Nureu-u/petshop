@@ -1,15 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: DANH SACH MA GIAM GIA
-   File    : views/admin/coupons/index.php
-   Dia chi  : ?r=admin/coupons
-   Controller: controllers/AdminCouponController.php  (ham index)
-   Model   : models/AdminCoupon.php
-   CSS      : public/css/admin-ui.css, nhom [5] HANG TIEU DE CUA TRANG; [7] THE TRANG; [9] BIEU DO
-           COT, THANH PHAN BO, VONG TRON TRANG TH; [10] NUT BAM; [13] BANG DANH SACH, NHAN TRANG
-           THAI VA PHAN TRANG; [14] CHI TIET DON HANG VA CAC KHOI PHU.
-   Cac khoi: 2 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Danh sach ma giam gia */
 ?>
 <?php
 /** @var array $items */

@@ -1,13 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: KHUNG CHAT NOI CHO KHACH HANG
-   File    : views/chatbot/widget.php
-   Cach dung: dat DUNG 1 DONG nay vao footer trang khach (views/layout/footer.php), truoc </body>:
-              <?php require BASE_PATH . '/views/chatbot/widget.php'; ?>
-   Controller: controllers/ChatbotController.php   (tuyen chatbot/ask, chatbot/reset)
-   CSS / JS : public/css/chatbot.css, public/js/chatbot.js
-   File nay tu day du: khong dung ham cua khu admin nen chay duoc o moi trang khach.
-   ============================================================================== */
+/* View: Khung chat noi cho khach hang */
 $cbVer = static function (string $p): string {
     $f = BASE_PATH . '/' . $p;
     return asset($p) . '?v=' . (is_file($f) ? (int) filemtime($f) : 0);

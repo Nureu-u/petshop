@@ -3,14 +3,7 @@ declare(strict_types=1);
 
 require_once BASE_PATH . '/core/AdminView.php';
 
-/* ==============================================================================
-   CONTROLLER: DANH GIA
-   File    : controllers/AdminReviewController.php
-   Moi ham cong khai (public) la mot trang hoac mot thao tac. Bang duong dan (nam trong index.php):
-     ?r=admin/reviews                         -> index() -> hien thi views/admin/reviews/index.php
-     ?r=admin/reviews/status                  -> status()
-   Du lieu lay tu: models/AdminReview.php
-   ============================================================================== */
+/* Controller: Danh gia */
 final class AdminReviewController
 {
     public function index(): void

@@ -1,23 +1,14 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   MODEL: DON HANG
-   File    : models/AdminOrder.php
-   Bang doc / ghi: coupon_usages, coupons, order_items, orders, payments, users
-   Duoc dung boi: controllers/AdminOrderController.php, models/AdminDashboard.php,
-               views/admin/dashboard/index.php, views/admin/orders/index.php,
-               views/admin/orders/show.php, views/admin/search/index.php,
-               views/admin/users/show.php
-   Ten bang va ten cot lay dung tu database/schema.sql cua TV3.
-   ============================================================================== */
-/** Truy van don hang cho khu quan tri (TV5). Chi doc dung cot trong schema cua TV3. */
+/* Model: Don hang */
+/** Truy van don hang cho khu quan tri. Chi doc dung cot trong schema cua TV3. */
 final class AdminOrder
 {
     public const STATUSES = ['PENDING_PAYMENT', 'CONFIRMED', 'SHIPPING', 'DELIVERED', 'CANCELLED'];
     public const PAY_STATUSES = ['PENDING', 'PAID', 'FAILED', 'REFUNDED'];
 
-    /** Cac buoc admin duoc phep chuyen. Don cho thanh toan chi tu xac nhan khi VNPAY bao thanh cong (TV4). */
+    /** Cac buoc admin duoc phep chuyen. Don cho thanh toan chi tu xac nhan khi SePay bao nhan du tien. */
     public const NEXT = [
         'PENDING_PAYMENT' => ['CANCELLED'],
         'CONFIRMED'       => ['SHIPPING', 'CANCELLED'],

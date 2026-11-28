@@ -1,13 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   MODEL: DANH SACH THU CUNG / SAN PHAM (loc, sap xep theo ma)
-   File    : models/AdminCatalog.php
-   Bang doc / ghi: pets, products, pet_categories, product_categories
-   Duoc dung boi: controllers/AdminPetController.php, controllers/AdminProductController.php
-   Ten bang va ten cot lay dung tu database/schema.sql cua TV3.
-   ============================================================================== */
+/* Model: Danh sach thu cung / san pham */
 /** Danh sach thu cung / san pham cho trang quan tri, co them cach sap xep theo ma (cu nhat truoc). Doc dung bang pets, products cua TV3. */
 final class AdminCatalog
 {

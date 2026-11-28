@@ -1,15 +1,8 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   MODEL: SO LIEU TRANG TONG QUAN
-   File    : models/AdminDashboard.php
-   Bang doc / ghi: coupons, order_items, orders, payments, pet_categories, pets,
-                product_categories, products, users
-   Duoc dung boi: controllers/AdminDashboardController.php, views/admin/dashboard/index.php
-   Ten bang va ten cot lay dung tu database/schema.sql cua TV3.
-   ============================================================================== */
-/** So lieu cho trang Tong quan (TV5). Chi doc dung bang va cot trong schema cua TV3. */
+/* Model: So lieu trang tong quan */
+/** So lieu cho trang Tong quan. Chi doc dung bang va cot trong schema cua TV3. */
 final class AdminDashboard
 {
     public const PERIODS = ['today', '7d', '30d', 'year'];

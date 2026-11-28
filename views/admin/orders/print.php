@@ -1,12 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: HOA DON IN (trang rieng, khong co menu)
-   File    : views/admin/orders/print.php
-   Dia chi  : ?r=admin/orders/invoice
-   Controller: controllers/AdminOrderController.php  (ham invoice)
-   Model   : models/AdminOrder.php
-   CSS      : public/css/admin-ui.css, nhom [14] CHI TIET DON HANG VA CAC KHOI PHU.
-   ============================================================================== */
+/* View: Hoa don in */
 ?>
 <?php
 /** @var array $order @var array $items @var ?array $coupon */

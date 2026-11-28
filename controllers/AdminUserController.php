@@ -3,16 +3,7 @@ declare(strict_types=1);
 
 require_once BASE_PATH . '/core/AdminView.php';
 
-/* ==============================================================================
-   CONTROLLER: NGUOI DUNG
-   File    : controllers/AdminUserController.php
-   Moi ham cong khai (public) la mot trang hoac mot thao tac. Bang duong dan (nam trong index.php):
-     ?r=admin/users                           -> index() -> hien thi views/admin/users/index.php
-     ?r=admin/users/show                      -> show() -> hien thi views/admin/users/show.php
-     ?r=admin/users/status                    -> status()
-   Du lieu lay tu: models/AdminUser.php
-   Dung cua TV3: Auth (chi goi, khong sua code cua TV3).
-   ============================================================================== */
+/* Controller: Nguoi dung */
 final class AdminUserController
 {
     public function index(): void

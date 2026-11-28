@@ -1,11 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: TAB chuyen giua Bai viet va Danh gia
-   File    : views/admin/layout/tabs_content.php
-   Dung boi : duoc "require" vao cac view khac (xem cac dong require trong views/admin/).
-   CSS      : public/css/admin-ui.css, nhom [11] TAB LOC NHANH.
-   Cac khoi: 1 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Tab chuyen giua bai viet va danh gia */
 ?>
 <?php /** Thanh chuyen giua Bai viet va Danh gia (chung mot muc "Blog & Danh gia" tren menu). */ ?>
 <?php /* ----- KHOI 1: Tab loc nhanh ----- */ ?>

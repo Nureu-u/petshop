@@ -1,14 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: DANH SACH DON HANG
-   File    : views/admin/orders/index.php
-   Dia chi  : ?r=admin/orders
-   Controller: controllers/AdminOrderController.php  (ham index)
-   Model   : models/AdminOrder.php
-   CSS      : public/css/admin-ui.css, nhom [5] HANG TIEU DE CUA TRANG; [7] THE TRANG; [10] NUT
-           BAM; [11] TAB LOC NHANH; [13] BANG DANH SACH, NHAN TRANG THAI VA PHAN TRANG.
-   Cac khoi: 4 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Danh sach don hang */
 ?>
 <?php
 /** @var array $result @var array $flt @var array $counts */

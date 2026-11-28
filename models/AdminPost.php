@@ -1,15 +1,8 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   MODEL: BAI VIET VA DANH MUC BAI VIET
-   File    : models/AdminPost.php
-   Bang doc / ghi: post_categories, posts, users
-   Duoc dung boi: controllers/AdminPostController.php, views/admin/posts/form.php,
-               views/admin/posts/index.php, views/admin/search/index.php
-   Ten bang va ten cot lay dung tu database/schema.sql cua TV3.
-   ============================================================================== */
-/** Quan ly bai viet va danh muc bai viet cho khu quan tri (TV5). */
+/* Model: Bai viet va danh muc bai viet */
+/** Quan ly bai viet va danh muc bai viet cho khu quan tri. */
 final class AdminPost
 {
     public const STATUSES = ['draft', 'published', 'hidden'];

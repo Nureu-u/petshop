@@ -1,14 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: TAO / SUA MA GIAM GIA
-   File    : views/admin/coupons/form.php
-   Dia chi  : ?r=admin/coupons/form
-   Controller: controllers/AdminCouponController.php  (ham form)
-   Model   : models/AdminCoupon.php
-   CSS      : public/css/admin-ui.css, nhom [5] HANG TIEU DE CUA TRANG; [7] THE TRANG; [10] NUT
-           BAM; [12] FORM NHAP LIEU; [14] CHI TIET DON HANG VA CAC KHOI PHU.
-   Cac khoi: 3 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Tao / sua ma giam gia */
 ?>
 <?php
 /** @var ?array $coupon @var array $old @var array $errors @var array $usages @var bool $locked */

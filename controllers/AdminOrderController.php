@@ -3,17 +3,7 @@ declare(strict_types=1);
 
 require_once BASE_PATH . '/core/AdminView.php';
 
-/* ==============================================================================
-   CONTROLLER: DON HANG
-   File    : controllers/AdminOrderController.php
-   Moi ham cong khai (public) la mot trang hoac mot thao tac. Bang duong dan (nam trong index.php):
-     ?r=admin/orders                          -> index() -> hien thi views/admin/orders/index.php
-     ?r=admin/orders/show                     -> show() -> hien thi views/admin/orders/show.php
-     ?r=admin/orders/status                   -> status()
-     ?r=admin/orders/export                   -> export()
-     ?r=admin/orders/invoice                  -> invoice() -> hien thi views/admin/orders/print.php
-   Du lieu lay tu: models/AdminOrder.php
-   ============================================================================== */
+/* Controller: Don hang */
 final class AdminOrderController
 {
     public function index(): void

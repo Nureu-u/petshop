@@ -1,12 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: TRANG DANG NHAP QUAN TRI (rieng cho admin)
-   File    : views/admin/auth/login.php
-   Dia chi  : ?r=admin/login, ?r=auth/login
-   Controller: controllers/AdminAuthController.php  (ham login)
-   CSS      : public/css/admin-ui.css, nhom [4] THANH DAU TRANG VA CAC MENU THA XUONG; [6] THONG
-           BAO NOI; [19] TRANG DANG NHAP.
-   ============================================================================== */
+/* View: Trang dang nhap quan tri */
 ?>
 <?php
 /** @var array $errors @var array $old */

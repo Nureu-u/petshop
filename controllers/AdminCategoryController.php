@@ -3,15 +3,7 @@ declare(strict_types=1);
 
 require_once BASE_PATH . '/core/AdminView.php';
 
-/* ==============================================================================
-   CONTROLLER: DANH MUC THU CUNG VA SAN PHAM
-   File    : controllers/AdminCategoryController.php
-   Moi ham cong khai (public) la mot trang hoac mot thao tac. Bang duong dan (nam trong index.php):
-     ?r=admin/manage/categories               -> index()
-     ?r=admin/manage/categories/save          -> save()
-     ?r=admin/manage/categories/toggle        -> toggle()
-   Dung cua TV3: PetCategory, ProductCategory (chi goi, khong sua code cua TV3).
-   ============================================================================== */
+/* Controller: Danh muc thu cung va san pham */
 /** Danh muc thu cung (type=pet) va danh muc san pham (type=product), dung lai model cua TV3. */
 final class AdminCategoryController
 {

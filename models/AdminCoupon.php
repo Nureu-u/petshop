@@ -1,14 +1,8 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   MODEL: MA GIAM GIA
-   File    : models/AdminCoupon.php
-   Bang doc / ghi: coupons
-   Duoc dung boi: controllers/AdminCouponController.php, views/admin/coupons/index.php
-   Ten bang va ten cot lay dung tu database/schema.sql cua TV3.
-   ============================================================================== */
-/** Quan ly ma giam gia cho khu quan tri (TV5). Theo dung rang buoc CHECK cua bang coupons. */
+/* Model: Ma giam gia */
+/** Quan ly ma giam gia cho khu quan tri. Theo dung rang buoc CHECK cua bang coupons. */
 final class AdminCoupon
 {
     /** running | upcoming | ended | off */

@@ -1,10 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: KHUNG TRANG - PHAN CUOI (dong khung, nap JavaScript)
-   File    : views/admin/layout/footer.php
-   Dung boi : moi trang admin: AdminView::render() nap header.php, roi file view cua trang, roi
-           footer.php.
-   ============================================================================== */
+/* View: Khung trang - phan cuoi */
 ?>
         </div>
     </section>

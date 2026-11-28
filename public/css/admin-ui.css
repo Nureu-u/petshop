@@ -2,15 +2,6 @@
    PETSHOP ADMIN - FILE GIAO DIEN (CSS) CUA TRANG QUAN TRI
    Phong cach: nen kem, menu espresso, diem nhan cam coral (theo file mau petshop-admin.html).
 
-   CACH DOC FILE NAY
-   - File chia thanh cac NHOM danh so. Moi nhom co khung ghi chu cho biet:
-       Hien o  : nhom nay ve ra phan nao tren man hinh.
-       Chay o  : file PHP / JS nao dung den nhom nay.
-       Muon sua: khi nao thi vao nhom nay.
-   - Trong moi nhom, tung khoi lenh co mot dong ghi chu ngan ngay phia tren.
-   - Moi bo chon (ten class) chi nam o MOT cho, khong bi lap rai rac trong file.
-   - Phan "@media" cuoi moi nhom la kieu rieng cho dien thoai / iPad.
-
    MUC LUC
     1. BIEN MAU VA KICH THUOC DUNG CHUNG (nen mong cua giao dien)     (2 rule)
     2. NEN TRANG, PHONG CHU VA CHU CO BAN                             (17 rule)
@@ -40,7 +31,6 @@
    Chay o  : :root = che do sang, [data-theme="dark"] = che do toi. Nut mat troi / mat trang o
              views/admin/layout/header.php doi thuoc tinh data-theme, code nam o public/js/admin-
              ui.js (muc 1).
-   Muon sua: Mau nen, mau chu, mau vien, mau lien ket, mau do bong (che do sang va toi).
    ============================================================================== */
 
 
@@ -84,7 +74,6 @@
    Hien o  : Moi trang admin (nen kem phia sau, chu, tieu de lon, chu goi y).
    Chay o  : views/admin/layout/header.php mo <div class="adm">; tieu de h1 va dong mo ta .sub nam
              trong tung trang (views/admin/.../index.php).
-   Muon sua: Phong chu, co chu chung, mau chu mo, kieu con so lon.
    ============================================================================== */
 
 
@@ -211,7 +200,6 @@ a.lk {
              o duoi.
    Chay o  : views/admin/layout/header.php (the <aside class="side">). Tren dien thoai menu truot ra
              khi bam nut 3 gach (public/js/admin-ui.js muc 1).
-   Muon sua: Mau menu, muc dang chon (gach cam ben trai), huy hieu so don, khoi admin cuoi menu.
    ============================================================================== */
 
 
@@ -539,7 +527,6 @@ a.lk {
              thong bao, nut tron ten admin.
    Chay o  : views/admin/layout/header.php (the <header class="util">). Menu tha xuong mo bang
              public/js/admin-ui.js (muc 1).
-   Muon sua: Kich thuoc va mau nut VI/EN, sang/toi, chuong, o tron ten admin, khung menu tha xuong.
    ============================================================================== */
 
 
@@ -892,7 +879,6 @@ body.menu-open .burger {
    [NHOM 5] HANG TIEU DE CUA TRANG
    Hien o  : Dong dau moi trang: tieu de ben trai, nut hanh dong (vi du "+ Them san pham") ben phai.
    Chay o  : The <div class="top"> trong moi file views/admin/.../index.php.
-   Muon sua: Khoang cach giua tieu de va noi dung ben duoi.
    ============================================================================== */
 
 
@@ -912,7 +898,6 @@ body.menu-open .burger {
    Hien o  : Khung hien goc phai tren sau khi luu/xoa/doi, tu mat sau vai giay. Cung dung lam khung
              bao loi trong trang dang nhap.
    Chay o  : views/admin/layout/header.php (khoi .toasts); tu an bang public/js/admin-ui.js (muc 1).
-   Muon sua: Mau, vi tri va do rong cua thong bao.
    ============================================================================== */
 
 
@@ -1010,7 +995,6 @@ body.menu-open .burger {
    Chay o  : Moi view trong views/admin/. Luoi .chips, .kpis, .r2, .r2b dung o
              views/admin/dashboard/index.php; luoi .dg dung o trang chi tiet (don hang, nguoi dung,
              ho so).
-   Muon sua: Vien, bo goc, bong do cua the; so cot cua luoi; khoang cach giua cac the.
    ============================================================================== */
 
 
@@ -1162,8 +1146,6 @@ body.menu-open .burger {
    [NHOM 8] THE SO LIEU CO O BIEU TUONG (Doanh thu, Don hang...)
    Hien o  : Trang Tong quan: 4 the so lieu o giua, moi the co o bieu tuong mau ben phai.
    Chay o  : views/admin/dashboard/index.php (khoi .kpis, class kc).
-   Muon sua: Co so, mau o bieu tuong cua tung the (k1 doanh thu, k2 don hang, k3 khach moi, k4 thu
-             cung).
    ============================================================================== */
 
 
@@ -1256,9 +1238,8 @@ body.menu-open .burger {
 /* ==============================================================================
    [NHOM 9] BIEU DO COT, THANH PHAN BO, VONG TRON TRANG THAI
    Hien o  : Trang Tong quan: bieu do doanh thu, doanh thu theo nhom hang, vong tron don theo trang
-             thai, thanh VNPAY, thu cung theo danh muc.
+             thai, thanh SePay, thu cung theo danh muc.
    Chay o  : views/admin/dashboard/index.php. So lieu lay tu models/AdminDashboard.php.
-   Muon sua: Mau cot ky nay / ky truoc, do cao bieu do, kich thuoc vong tron.
    ============================================================================== */
 
 
@@ -1447,7 +1428,6 @@ body.menu-open .burger {
    Hien o  : Moi trang: nut cam chinh (.b1), nut vien (.b2), nut do nhe (.b3), nut nho (.sm), nut "+
              Them ..." (.act).
    Chay o  : Dung trong tat ca views/admin/.
-   Muon sua: Mau, bo goc, hieu ung khi re chuot cua nut.
    ============================================================================== */
 
 
@@ -1548,7 +1528,6 @@ body.menu-open .burger {
              danh sach.
    Chay o  : views/admin/orders/index.php, users, coupons, reviews, posts, catalog/pets,
              catalog/products. O chon tu loc nho public/js/admin-ui.js (muc 8).
-   Muon sua: Kieu tab dang chon (nen cam), kich thuoc cac o trong thanh loc.
    ============================================================================== */
 
 
@@ -1652,7 +1631,6 @@ body.menu-open .burger {
              dien.
    Chay o  : views/admin/coupons/form.php, catalog/pets/form.php, catalog/products/form.php,
              posts/form.php, profile/index.php, settings/index.php.
-   Muon sua: Khoang cach giua cac o, chu bao loi do, bo cuc 2 cot trong form.
    ============================================================================== */
 
 
@@ -2173,7 +2151,7 @@ input[type="password"]::-webkit-credentials-auto-fill-button {
     color: var(--muted);
 }
 
-/* Khung CANH BAO vang (huy don can hoan tien VNPAY...). */
+/* Khung CANH BAO vang (huy don can hoan tien chuyen khoan...). */
 .warn {
     border-radius: 12px;
     padding: 10px 14px;
@@ -2239,7 +2217,6 @@ details summary {
    [NHOM 15] HOP XAC NHAN (hoi "Ban co chac khong?")
    Hien o  : Hien giua man hinh khi bam Dang xuat, Huy don, Khoa tai khoan, Xoa danh muc...
    Chay o  : Form nao co thuoc tinh data-confirm. Hop duoc tao boi public/js/admin-ui.js (muc 7).
-   Muon sua: Kich thuoc, mau, bo goc cua hop xac nhan.
    ============================================================================== */
 
 
@@ -2306,7 +2283,6 @@ details summary {
              loc don hang.
    Chay o  : Tao boi public/js/admin-ui.js (muc 3) cho moi o <input type="date"> va <input
              type="datetime-local">.
-   Muon sua: Mau ngay dang chon, kich thuoc o ngay, cot gio phut.
    ============================================================================== */
 
 
@@ -2623,7 +2599,6 @@ details summary {
    Hien o  : Trang Ho so cua toi (3 o mat khau).
    Chay o  : public/js/admin-ui.js (muc 4) tu them nut vao moi o mat khau trong khu admin. Trang
              dang nhap co nut rieng (class vl-eye).
-   Muon sua: Vi tri va mau cua nut con mat.
    ============================================================================== */
 
 
@@ -2673,7 +2648,6 @@ details summary {
    [NHOM 18] O XEM TRUOC ANH NEN TRANG DANG NHAP
    Hien o  : Trang Cai dat giao dien, khoi "Xem truoc".
    Chay o  : views/admin/settings/index.php. Anh va dong chu luu boi models/AdminSettings.php.
-   Muon sua: Chieu cao va kieu o xem truoc.
    ============================================================================== */
 
 
@@ -2716,7 +2690,6 @@ details summary {
              ?r=auth/login).
    Chay o  : views/admin/auth/login.php do controllers/AdminAuthController.php hien thi. Anh nen doi
              o trang Cai dat giao dien.
-   Muon sua: Mau nen trai, bo goc tam trang ben phai, nut Dang nhap, o nhap co bieu tuong.
    ============================================================================== */
 
 
@@ -3213,7 +3186,6 @@ details summary {
    Hien o  : Cot bieu do moc len, dau chan troi nhe o trang dang nhap, chuyen trang muot.
    Chay o  : Dung boi bieu do o dashboard/index.php, trang dang nhap; lop no-anim duoc gan boi
              views/admin/layout/header.php. Nguoi dung bat "giam chuyen dong" thi moi hieu ung tat.
-   Muon sua: Bat tat hieu ung, thoi gian chay hieu ung.
    ============================================================================== */
 
 

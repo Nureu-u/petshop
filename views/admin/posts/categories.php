@@ -1,15 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: DANH MUC BAI VIET
-   File    : views/admin/posts/categories.php
-   Dia chi  : ?r=admin/posts/categories, ?r=admin/posts/categories/save
-   Controller: controllers/AdminPostController.php  (ham renderCategories)
-   Model   : models/AdminPost.php
-   CSS      : public/css/admin-ui.css, nhom [5] HANG TIEU DE CUA TRANG; [7] THE TRANG; [10] NUT
-           BAM; [11] TAB LOC NHANH; [12] FORM NHAP LIEU; [13] BANG DANH SACH, NHAN TRANG THAI VA
-           PHAN TRANG; [14] CHI TIET DON HANG VA CAC KHOI PHU.
-   Cac khoi: 3 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Danh muc bai viet */
 ?>
 <?php
 /** @var array $items @var array $errors @var array $old */

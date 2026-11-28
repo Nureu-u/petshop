@@ -1,14 +1,8 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   MODEL: DANH GIA
-   File    : models/AdminReview.php
-   Bang doc / ghi: pets, products, review_images, reviews, users
-   Duoc dung boi: controllers/AdminReviewController.php
-   Ten bang va ten cot lay dung tu database/schema.sql cua TV3.
-   ============================================================================== */
-/** Quan ly danh gia cho khu quan tri (TV5). Danh gia chi co 2 trang thai: visible / hidden. */
+/* Model: Danh gia */
+/** Quan ly danh gia cho khu quan tri. Danh gia chi co 2 trang thai: visible / hidden. */
 final class AdminReview
 {
     public const STATUSES = ['visible', 'hidden'];

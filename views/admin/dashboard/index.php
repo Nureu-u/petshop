@@ -1,16 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: TONG QUAN (BANG DIEU KHIEN)
-   File    : views/admin/dashboard/index.php
-   Dia chi  : ?r=admin/dashboard
-   Controller: controllers/AdminDashboardController.php  (ham index)
-   Model   : models/AdminDashboard.php
-   CSS      : public/css/admin-ui.css, nhom [5] HANG TIEU DE CUA TRANG; [7] THE TRANG; [8] THE SO
-           LIEU CO O BIEU TUONG; [9] BIEU DO COT, THANH PHAN BO, VONG TRON TRANG TH; [10] NUT
-           BAM; [11] TAB LOC NHANH; [13] BANG DANH SACH, NHAN TRANG THAI VA PHAN TRANG; [14] CHI
-           TIET DON HANG VA CAC KHOI PHU.
-   Cac khoi: 7 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Tong quan */
 ?>
 <?php
 /**

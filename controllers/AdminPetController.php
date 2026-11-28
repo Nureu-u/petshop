@@ -3,16 +3,8 @@ declare(strict_types=1);
 
 require_once BASE_PATH . '/core/AdminView.php';
 
-/* ==============================================================================
-   CONTROLLER: THU CUNG
-   File    : controllers/AdminPetController.php
-   Moi ham cong khai (public) la mot trang hoac mot thao tac. Bang duong dan (nam trong index.php):
-     ?r=admin/manage/pets                     -> index() -> hien thi views/admin/catalog/pets/index.php
-     ?r=admin/manage/pets/form                -> form() -> hien thi views/admin/catalog/pets/form.php
-     ?r=admin/manage/pets/status              -> status()
-   Dung cua TV3: Database, Pet, PetCategory, Uploader (chi goi, khong sua code cua TV3).
-   ============================================================================== */
-/** Quan ly thu cung giao dien moi cua TV5. Dung lai Pet, PetCategory, Uploader cua TV3 (khong sua file TV3). */
+/* Controller: Thu cung */
+/** Quan ly thu cung giao dien. Dung lai Pet, PetCategory, Uploader cua TV3. */
 final class AdminPetController
 {
     public function index(): void

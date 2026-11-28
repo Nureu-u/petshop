@@ -1,15 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: DANH SACH DANH GIA
-   File    : views/admin/reviews/index.php
-   Dia chi  : ?r=admin/reviews
-   Controller: controllers/AdminReviewController.php  (ham index)
-   Model   : models/AdminReview.php
-   CSS      : public/css/admin-ui.css, nhom [5] HANG TIEU DE CUA TRANG; [7] THE TRANG; [10] NUT
-           BAM; [11] TAB LOC NHANH; [13] BANG DANH SACH, NHAN TRANG THAI VA PHAN TRANG; [14] CHI
-           TIET DON HANG VA CAC KHOI PHU.
-   Cac khoi: 4 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Danh sach danh gia */
 ?>
 <?php
 /** @var array $result @var array $flt @var array $stats @var array $images */

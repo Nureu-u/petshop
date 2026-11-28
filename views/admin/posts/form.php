@@ -1,14 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: VIET / SUA BAI VIET
-   File    : views/admin/posts/form.php
-   Dia chi  : ?r=admin/posts/form
-   Controller: controllers/AdminPostController.php  (ham form)
-   Model   : models/AdminPost.php
-   CSS      : public/css/admin-ui.css, nhom [5] HANG TIEU DE CUA TRANG; [7] THE TRANG; [10] NUT
-           BAM; [12] FORM NHAP LIEU; [14] CHI TIET DON HANG VA CAC KHOI PHU.
-   Cac khoi: 2 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Viet / sua bai viet */
 ?>
 <?php
 /** @var ?array $post @var array $old @var array $errors @var array $cats */

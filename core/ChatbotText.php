@@ -1,13 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   CORE: XU LY CHU CHO CHATBOT (ham thuan, khong dung database)
-   File    : core/ChatbotText.php
-   Duoc dung boi: models/Chatbot.php
-   Gom: bo dau tieng Viet, tach tu, do giong nhau cosine, cham diem tu khoa (BM25 rut gon),
-        tron diem vector + tu khoa (buoc xep hang lai - ranking).
-   ============================================================================== */
+/* Core: Xu ly chu cho chatbot */
 final class ChatbotText
 {
     /** Tu hay gap, khong mang nghia khi tim kiem. Viet CO dau de khong nham "cho" (cho, tang) voi "cho" (con cho). */

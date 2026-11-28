@@ -1,13 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: KHUNG TRANG - PHAN DAU (menu trai, thanh dau trang, thong bao noi)
-   File    : views/admin/layout/header.php
-   Dung boi : moi trang admin: AdminView::render() nap header.php, roi file view cua trang, roi
-           footer.php.
-   CSS      : public/css/admin-ui.css, nhom [3] MENU BEN TRAI; [4] THANH DAU TRANG VA CAC MENU THA
-           XUONG; [6] THONG BAO NOI; [13] BANG DANH SACH, NHAN TRANG THAI VA PHAN TRANG.
-   Cac khoi: danh dau bang cac dong "----- ... -----" ben duoi.
-   ============================================================================== */
+/* View: Khung trang - phan dau */
 ?>
 <?php
 /** @var string $adminActive @var string $adminTitle */

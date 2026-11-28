@@ -1,15 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   CONTROLLER: CHATBOT CHO KHACH HANG
-   File    : controllers/ChatbotController.php
-   Moi ham cong khai (public) la mot thao tac tra ve JSON. Bang duong dan (nam trong index.php):
-     ?r=chatbot/ask                           -> ask()    nhan cau hoi (POST), tra loi
-     ?r=chatbot/reset                         -> reset()  xoa cuoc tro chuyen dang mo (POST)
-   Du lieu lay tu: models/Chatbot.php
-   Khung chat hien o trang khach: them 1 dong vao footer, xem docs/CHATBOT_HUONG_DAN.md
-   ============================================================================== */
+/* Controller: Chatbot cho khach hang */
 final class ChatbotController
 {
     public function ask(): void

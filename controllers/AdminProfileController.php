@@ -3,13 +3,7 @@ declare(strict_types=1);
 
 require_once BASE_PATH . '/core/AdminView.php';
 
-/* ==============================================================================
-   CONTROLLER: HO SO QUAN TRI VIEN
-   File    : controllers/AdminProfileController.php
-   Moi ham cong khai (public) la mot trang hoac mot thao tac. Bang duong dan (nam trong index.php):
-     ?r=admin/profile                         -> index() -> hien thi views/admin/profile/index.php
-   Dung cua TV3: Auth, User (chi goi, khong sua code cua TV3).
-   ============================================================================== */
+/* Controller: Ho so quan tri vien */
 /** Ho so quan tri vien: sua thong tin ca nhan va doi mat khau (dung lai ham cua TV3). */
 final class AdminProfileController
 {

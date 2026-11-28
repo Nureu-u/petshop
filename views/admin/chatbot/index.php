@@ -1,14 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: QUAN LY CHATBOT
-   File    : views/admin/chatbot/index.php
-   Dia chi  : ?r=admin/chatbot
-   Controller: controllers/AdminChatbotController.php  (ham index)
-   Model   : models/Chatbot.php
-   CSS      : public/css/admin-ui.css, nhom [5] HANG TIEU DE CUA TRANG; [7] THE TRANG; [10] NUT
-           BAM; [12] FORM NHAP LIEU; [13] BANG DANH SACH, NHAN TRANG THAI VA PHAN TRANG.
-   Cac khoi: 5 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Quan ly chatbot */
 ?>
 <?php
 /** @var array $stats @var array $faqs @var array $recent @var bool $aiOn @var ?array $edit @var string $model */

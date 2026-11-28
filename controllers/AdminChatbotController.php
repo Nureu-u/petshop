@@ -3,17 +3,7 @@ declare(strict_types=1);
 
 require_once BASE_PATH . '/core/AdminView.php';
 
-/* ==============================================================================
-   CONTROLLER: QUAN LY CHATBOT (khu quan tri)
-   File    : controllers/AdminChatbotController.php
-   Moi ham cong khai (public) la mot trang hoac mot thao tac. Bang duong dan (nam trong index.php):
-     ?r=admin/chatbot                         -> index()      hien thi views/admin/chatbot/index.php
-     ?r=admin/chatbot/faq                     -> faqSave()    them / sua cau hoi thuong gap
-     ?r=admin/chatbot/faq/toggle              -> faqToggle()  an / hien cau hoi thuong gap
-     ?r=admin/chatbot/reindex                 -> reindex()    cap nhat kho tri thuc va vector
-     ?r=admin/chatbot/test                    -> test()       hoi thu (tra JSON, kem diem tung doan)
-   Du lieu lay tu: models/Chatbot.php
-   ============================================================================== */
+/* Controller: Quan ly chatbot */
 final class AdminChatbotController
 {
     public function index(): void

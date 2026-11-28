@@ -1,14 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: CAI DAT GIAO DIEN (anh nen trang dang nhap)
-   File    : views/admin/settings/index.php
-   Dia chi  : ?r=admin/settings
-   Controller: controllers/AdminSettingsController.php  (ham index)
-   Model   : models/AdminSettings.php
-   CSS      : public/css/admin-ui.css, nhom [5] HANG TIEU DE CUA TRANG; [7] THE TRANG; [10] NUT
-           BAM; [12] FORM NHAP LIEU; [18] O XEM TRUOC ANH NEN TRANG DANG NHAP.
-   Cac khoi: 2 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Cai dat giao dien */
 ?>
 <?php
 /** @var array $cfg @var array $errors */

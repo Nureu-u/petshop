@@ -3,16 +3,8 @@ declare(strict_types=1);
 
 require_once BASE_PATH . '/core/AdminView.php';
 
-/* ==============================================================================
-   CONTROLLER: SAN PHAM
-   File    : controllers/AdminProductController.php
-   Moi ham cong khai (public) la mot trang hoac mot thao tac. Bang duong dan (nam trong index.php):
-     ?r=admin/manage/products                 -> index() -> hien thi views/admin/catalog/products/index.php
-     ?r=admin/manage/products/form            -> form() -> hien thi views/admin/catalog/products/form.php
-     ?r=admin/manage/products/status          -> status()
-   Dung cua TV3: Database, Product, ProductCategory, Uploader (chi goi, khong sua code cua TV3).
-   ============================================================================== */
-/** Quan ly san pham giao dien moi cua TV5. Dung lai Product, ProductCategory, Uploader cua TV3. */
+/* Controller: San pham */
+/** Quan ly san pham giao dien. Dung lai Product, ProductCategory, Uploader cua TV3. */
 final class AdminProductController
 {
     public function index(): void

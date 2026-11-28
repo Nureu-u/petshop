@@ -1,13 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   MODEL: CAI DAT GIAO DIEN (luu file JSON, khong dung database)
-   File    : models/AdminSettings.php
-   Bang doc / ghi: (khong dung database)
-   Duoc dung boi: controllers/AdminSettingsController.php, views/admin/auth/login.php
-   Ten bang va ten cot lay dung tu database/schema.sql cua TV3.
-   ============================================================================== */
+/* Model: Cai dat giao dien */
 /** Cai dat giao dien khu quan tri (luu trong file JSON, khong can them bang DB). */
 final class AdminSettings
 {

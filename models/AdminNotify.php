@@ -1,13 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   MODEL: THONG BAO TRONG CHUONG
-   File    : models/AdminNotify.php
-   Bang doc / ghi: coupons, orders, payments, posts, products
-   Duoc dung boi: views/admin/layout/header.php
-   Ten bang va ten cot lay dung tu database/schema.sql cua TV3.
-   ============================================================================== */
+/* Model: Thong bao trong chuong */
 /** Thong bao "viec can xu ly" cho chuong tren thanh dau trang (tinh truc tiep tu DB, khong luu trang thai da doc). */
 final class AdminNotify
 {

@@ -3,14 +3,7 @@ declare(strict_types=1);
 
 require_once BASE_PATH . '/core/AdminView.php';
 
-/* ==============================================================================
-   CONTROLLER: CAI DAT GIAO DIEN
-   File    : controllers/AdminSettingsController.php
-   Moi ham cong khai (public) la mot trang hoac mot thao tac. Bang duong dan (nam trong index.php):
-     ?r=admin/settings                        -> index() -> hien thi views/admin/settings/index.php
-   Du lieu lay tu: models/AdminSettings.php
-   Dung cua TV3: Uploader (chi goi, khong sua code cua TV3).
-   ============================================================================== */
+/* Controller: Cai dat giao dien */
 /** Cai dat giao dien: doi anh nen va dong chu cua trang dang nhap admin, khong can sua code. */
 final class AdminSettingsController
 {

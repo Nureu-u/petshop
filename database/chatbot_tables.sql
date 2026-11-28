@@ -1,6 +1,6 @@
 -- ==============================================================================
--- CHATBOT (TV5): 2 bang rieng, khong sua bang nao cua TV3.
--- Dan vao cuoi database/schema.sql (hoac chay rieng trong phpMyAdmin, chay lai nhieu lan khong loi).
+-- Chatbot: 2 bang rieng (chatbot_knowledge, chatbot_messages).
+-- Co the dan vao cuoi schema.sql hoac chay rieng; chay lai nhieu lan khong loi.
 -- ==============================================================================
 
 -- Kho tri thuc: thu cung, san pham, danh muc, bai viet (tu dong) va cau hoi thuong gap (admin viet)

@@ -1,14 +1,8 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   MODEL: NGUOI DUNG
-   File    : models/AdminUser.php
-   Bang doc / ghi: orders, users
-   Duoc dung boi: controllers/AdminUserController.php, views/admin/users/index.php
-   Ten bang va ten cot lay dung tu database/schema.sql cua TV3.
-   ============================================================================== */
-/** Quan ly nguoi dung cho khu quan tri (TV5). */
+/* Model: Nguoi dung */
+/** Quan ly nguoi dung cho khu quan tri. */
 final class AdminUser
 {
     public const ROLES = ['customer', 'admin'];

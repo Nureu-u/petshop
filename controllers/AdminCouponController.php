@@ -3,15 +3,7 @@ declare(strict_types=1);
 
 require_once BASE_PATH . '/core/AdminView.php';
 
-/* ==============================================================================
-   CONTROLLER: MA GIAM GIA
-   File    : controllers/AdminCouponController.php
-   Moi ham cong khai (public) la mot trang hoac mot thao tac. Bang duong dan (nam trong index.php):
-     ?r=admin/coupons                         -> index() -> hien thi views/admin/coupons/index.php
-     ?r=admin/coupons/form                    -> form() -> hien thi views/admin/coupons/form.php
-     ?r=admin/coupons/toggle                  -> toggle()
-   Du lieu lay tu: models/AdminCoupon.php
-   ============================================================================== */
+/* Controller: Ma giam gia */
 final class AdminCouponController
 {
     public function index(): void

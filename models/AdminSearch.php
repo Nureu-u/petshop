@@ -1,13 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   MODEL: TIM KIEM CHUNG
-   File    : models/AdminSearch.php
-   Bang doc / ghi: coupons, orders, pets, posts, products, users
-   Duoc dung boi: controllers/AdminSearchController.php
-   Ten bang va ten cot lay dung tu database/schema.sql cua TV3.
-   ============================================================================== */
+/* Model: Tim kiem chung */
 /** Tim kiem nhanh trong khu quan tri: don hang, nguoi dung, thu cung, san pham, bai viet, ma giam gia. */
 final class AdminSearch
 {

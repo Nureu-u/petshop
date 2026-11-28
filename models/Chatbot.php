@@ -1,21 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   MODEL: CHATBOT TU VAN (RAG nhe: tim thong tin trong database roi nho Gemini viet cau tra loi)
-   File    : models/Chatbot.php
-   Bang doc : pets, products, pet_categories, product_categories, posts, orders, order_items, payments
-   Bang rieng cua TV5 (tu tao neu chua co, xem database/chatbot_tv5.sql):
-              chatbot_knowledge (kho tri thuc + vector), chatbot_messages (lich su hoi dap)
-   Duoc dung boi: controllers/ChatbotController.php, controllers/AdminChatbotController.php
-   Luong hoat dong khi khach hoi:
-     1) kiem tra do dai, gioi han so cau hoi
-     2) tim cac doan tri thuc lien quan: vector (Gemini) + tu khoa, tron diem, lay top 5
-     3) neu hoi ve don hang va da dang nhap: them thong tin don CUA CHINH KHACH
-     4) ghep prompt (vai tro, pham vi, quy tac) roi goi Gemini
-     5) loi Gemini hoac chua co khoa: tra loi truc tiep tu cac doan tim duoc (che do du phong)
-   Ten bang va ten cot cua TV3 lay dung tu database/schema.sql, khong sua gi cua TV3.
-   ============================================================================== */
+/* Model: Chatbot tu van */
 final class Chatbot
 {
     public const MAX_LEN = 500;
@@ -411,7 +397,7 @@ final class Chatbot
     public static function wantsOrderInfo(string $question): bool
     {
         $f = ChatbotText::fold($question);
-        foreach (['don hang', 'ma don', 'don cua', 'don toi', 'don minh', 'order', 'van chuyen', 'giao hang chua', 'da thanh toan chua', 'tra cuu'] as $w) {
+        foreach (['don hang', 'ma don', 'don cua', 'don toi', 'don minh', 'order', 'van chuyen', 'giao hang chua', 'da thanh toan chua', 'tra cuu', 'da mua', 'minh mua', 'toi mua', 'mua bao nhieu', 'mua nhung gi', 'mua gi', 'lich su mua', 'da dat', 'dat hang'] as $w) {
             if (str_contains($f, $w)) {
                 return true;
             }
@@ -472,7 +458,6 @@ QUY TẮC BẮT BUỘC:
 7. Không tự nhận mình là con người. Không hứa những việc bạn không làm được (đặt hàng hộ, hoàn tiền, giảm giá riêng).
 8. Khi khách dùng các từ như "bé này", "con đó", "bé ấy", hãy hiểu là bé hoặc sản phẩm vừa được nhắc ở lượt trước trong cuộc trò chuyện, không hỏi lại tên nếu đã rõ.
 9. Mỗi dòng thú cưng trong context là một bé riêng. Chỉ khi khách hỏi "còn mấy con", "còn bao nhiêu bé" thì mới nói số bé cùng giống đang có trong context. Các câu hỏi khác thì không nhắc chuyện này. Với sản phẩm thì đọc số lượng tồn trong context.
-
 CÁCH TRẢ LỜI: xưng "mình", gọi khách là "bạn". Thân thiện, ngắn gọn (tối đa khoảng 120 từ), đi thẳng vào câu trả lời. Khi nhắc thú cưng hoặc sản phẩm, gọi đúng tên trong context. Nếu có nhiều lựa chọn thì liệt kê tối đa 3 mục, mỗi mục một dòng bắt đầu bằng dấu "-". Không dùng định dạng đậm, tiêu đề hay bảng.
 
 VÍ DỤ
@@ -518,6 +503,12 @@ TXT;
             return self::result('Câu hỏi hơi dài, bạn rút gọn dưới ' . self::MAX_LEN . ' ký tự giúp mình nhé.', [], 'blocked');
         }
 
+        // Chao hoi / cam on / tam biet: tra loi than thien ngay, khong can tim kiem hay goi AI
+        $talk = self::smallTalk($question);
+        if ($talk !== null) {
+            return self::result($talk, [], 'fallback', []);
+        }
+
         // Cau hoi noi tiep ("be nay con may con"): ghep them cau truoc de tim dung be dang noi toi
         $found = self::search(self::contextualQuery($question, $history));
         $hits = $found['hits'];
@@ -554,6 +545,27 @@ TXT;
         $r = self::result(self::fallbackAnswer($hits, $orderCtx), $hits, 'fallback', self::skipShown(self::itemsOf($hits), $question, $shown));
         $r['error'] = $err;
         return $r;
+    }
+
+    /** Cau chao, cam on, tam biet ngan gon -> cau tra loi san; cau khac tra ve null. */
+    private static function smallTalk(string $question): ?string
+    {
+        $f = trim((string) preg_replace('/[^a-z0-9 ]+/', ' ', ChatbotText::fold($question)));
+        $f = trim((string) preg_replace('/\s+/', ' ', $f));
+        if ($f === '' || strlen($f) > 40) {
+            return null;
+        }
+        $tail = '(?: (?:shop|ban|ad|admin|bot|a|nhe|nha|oi|ne|ha|nhieu|rat|lam|qua))*';
+        if (preg_match('/^(?:hi+|hello+|helo+|hey+|alo|xin chao|chao|chao buoi (?:sang|chieu|toi)|good (?:morning|afternoon|evening)|e+m* oi|shop oi|ban oi)' . $tail . '$/', $f)) {
+            return "Xin chào bạn!\nMình là trợ lý PetShop.\nBạn muốn tìm thú cưng, sản phẩm, xem giá hay hỏi về đơn hàng? Cứ hỏi mình nhé.";
+        }
+        if (preg_match('/^(?:cam on|cảm on|thanks?|thank you|thankyou|tks|cam on nhieu|cam on rat nhieu)' . $tail . '$/', $f)) {
+            return "Không có gì ạ! Cần thêm gì về thú cưng hay sản phẩm bạn cứ hỏi mình nhé.";
+        }
+        if (preg_match('/^(?:tam biet|bye+|bai bai|bye bye|hen gap lai)' . $tail . '$/', $f)) {
+            return "Tạm biệt bạn nhé! Hẹn gặp lại bạn ở PetShop.";
+        }
+        return null;
     }
 
     /**

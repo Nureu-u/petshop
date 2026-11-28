@@ -1,14 +1,5 @@
 <?php
-/* ==============================================================================
-   VIEW: CHI TIET NGUOI DUNG
-   File    : views/admin/users/show.php
-   Dia chi  : ?r=admin/users/show
-   Controller: controllers/AdminUserController.php  (ham show)
-   Model   : models/AdminUser.php
-   CSS      : public/css/admin-ui.css, nhom [5] HANG TIEU DE CUA TRANG; [7] THE TRANG; [13] BANG
-           DANH SACH, NHAN TRANG THAI VA PHAN TRANG; [14] CHI TIET DON HANG VA CAC KHOI PHU.
-   Cac khoi: 2 khoi, danh dau bang cac dong "----- KHOI n: ... -----" ben duoi.
-   ============================================================================== */
+/* View: Chi tiet nguoi dung */
 ?>
 <?php
 /** @var array $account @var array $orders */

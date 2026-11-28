@@ -1,16 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/* ==============================================================================
-   LOP DUNG CHUNG: core/AdminView.php
-   Gom : AdminView::render() ve mot trang admin (nap header, view, footer); AdminView::lang() va
-      ham t() dich chu VI/EN (tu lang/vi.php, lang/en.php); AdminView::icon() tra ve bieu tuong
-      SVG; AdminView::pendingOrders() dem don cho cho huy hieu menu; money_short() rut gon tien
-      (1,2 trieu); row_no() danh so thu tu trong bang; phone_like() chuan hoa so dien thoai khi
-      tim kiem.
-   Muon them bieu tuong moi: them mot dong vao hang so ICONS trong file nay.
-   Muon them cau chu moi: them cung mot khoa vao lang/vi.php va lang/en.php.
-   ============================================================================== */
+/* Lop dung chung: Adminview */
 /**
  * Khung giao dien khu quan tri cua TV5 (layout rieng, VI/EN, sang/toi).
  * Khong sua view() hay header cua TV3.
