@@ -22,8 +22,8 @@
                 <h4>Hỗ trợ khách hàng</h4>
                 <ul>
                     <li>Địa chỉ: TP. Hồ Chí Minh</li>
-                    <li>Email: support@petshop.local</li>
-                    <li>Hotline tư vấn: 1900 6868 (08:00 – 21:00)</li>
+                    <li>Email: petshopnhom3@gmail.com</li>
+                    <li>Hotline tư vấn: 0357 830 907 (08:00 – 21:00)</li>
                     <li>Thanh toán: COD & Chuyển khoản QR (SePay)</li>
                 </ul>
             </div>
