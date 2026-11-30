@@ -35,7 +35,9 @@ final class User
         } elseif (self::findByEmail($email)) {
             $errors['email'] = 'Email này đã được đăng ký.';
         }
-        if ($phone !== '' && !preg_match('/^(0|\+84)[0-9]{9,10}$/', $phone)) {
+        if ($phone === '') {
+            $errors['phone'] = 'Số điện thoại bắt buộc.';
+        } elseif (!preg_match('/^(0|\+84)[0-9]{9,10}$/', $phone)) {
             $errors['phone'] = 'Số điện thoại không hợp lệ.';
         }
         if (strlen($pass) < 8 || strlen($pass) > 72) {

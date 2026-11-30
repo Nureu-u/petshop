@@ -17,7 +17,7 @@ final class AuthController
             $err = Auth::attempt($email, (string) ($_POST['password'] ?? ''));
             if ($err === null) {
                 flash('success', 'Đăng nhập thành công.');
-                redirect(Auth::isAdmin() ? 'admin/pets' : 'home');
+                redirect(Auth::isAdmin() ? 'admin/dashboard' : 'home');
             }
             $errors['login'] = $err;
         }
