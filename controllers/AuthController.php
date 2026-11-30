@@ -120,16 +120,27 @@ final class AuthController
                 $user = User::findByEmail($email);
                 if ($user && $user['status'] === 'active') {
                     $token = PasswordReset::create($user['id']);
-                    $link = (isset($_SERVER['HTTPS']) ? 'https' : 'http') . '://' . $_SERVER['HTTP_HOST']
-                          . url('auth/reset', ['token' => $token]);
-                    // TODO: khi có hạ tầng email (PHPMailer/SMTP), gửi $link qua email tại đây.
-                    // Chế độ debug (demo đồ án): hiển thị link trực tiếp vì chưa gửi email thật.
-                    if (config('debug')) {
+                    // Nên khai báo 'site_url' trong config.local.php (vd https://tenmiencuaban.com) để tránh giả mạo Host.
+                    $base = rtrim((string) config('site_url', ''), '/');
+                    if ($base === '') {
+                        $base = (isset($_SERVER['HTTPS']) ? 'https' : 'http') . '://' . $_SERVER['HTTP_HOST'];
+                    }
+                    $link = $base . url('auth/reset', ['token' => $token]);
+                    $html = '<p>Xin chào ' . e($user['full_name'] ?? 'bạn') . ',</p>'
+                          . '<p>Bạn (hoặc ai đó) vừa yêu cầu đặt lại mật khẩu tại PetShop. '
+                          . 'Bấm vào nút bên dưới để đặt mật khẩu mới (liên kết dùng được một lần, hiệu lực 30 phút):</p>'
+                          . '<p><a href="' . e($link) . '" style="display:inline-block;padding:10px 18px;background:#f97316;'
+                          . 'color:#fff;text-decoration:none;border-radius:8px">Đặt lại mật khẩu</a></p>'
+                          . '<p>Nếu nút không bấm được, copy liên kết sau vào trình duyệt:<br>' . e($link) . '</p>'
+                          . '<p>Nếu không phải bạn yêu cầu, hãy bỏ qua email này.</p>';
+                    $sent = Mailer::send($email, 'PetShop - Đặt lại mật khẩu', $html);
+                    // Chỉ hiển thị liên kết khi đang debug VÀ chưa gửi được email (demo trên máy cá nhân).
+                    if (!$sent && config('debug')) {
                         $resetLink = $link;
                     }
                 }
                 // Luôn trả cùng một thông báo để không lộ email nào đã đăng ký.
-                flash('success', 'Nếu email tồn tại trong hệ thống, hướng dẫn đặt lại mật khẩu đã được tạo.');
+                flash('success', 'Nếu email tồn tại trong hệ thống, liên kết đặt lại mật khẩu đã được gửi tới email đó.');
             }
         }
         $title = 'Quên mật khẩu';
