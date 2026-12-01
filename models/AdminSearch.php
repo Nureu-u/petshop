@@ -33,7 +33,7 @@ final class AdminSearch
                             ORDER BY created_at DESC LIMIT 5', 3),
             'products' => $run('SELECT id, name, price, stock, status FROM products WHERE name LIKE :p1 ORDER BY name LIMIT 5', 1),
             'posts' => $run('SELECT id, title, status FROM posts WHERE title LIKE :p1 ORDER BY created_at DESC LIMIT 5', 1),
-            'coupons' => $run('SELECT id, code, status FROM coupons WHERE code LIKE :p1 ORDER BY code LIMIT 5', 1),
+            'coupons' => $run('SELECT id, code, status FROM coupons WHERE CONVERT(code USING utf8mb4) LIKE :p1 ORDER BY code LIMIT 5', 1),
         ];
     }
 }
