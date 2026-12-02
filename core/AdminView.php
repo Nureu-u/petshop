@@ -71,6 +71,11 @@ final class AdminView
         extract($data, EXTR_SKIP);
         $adminActive = $active;
         $adminTitle = $title !== '' ? $title : t('nav.' . $active);
+        // Cac trang danh sach / chi tiet nay se tu cap nhat bang bang moi 3 giay (script o footer.php)
+        $adminLive = in_array($__view, [
+            'orders/index', 'orders/show', 'users/index', 'users/show', 'catalog/pets/index',
+            'catalog/products/index', 'coupons/index', 'reviews/index', 'posts/index',
+        ], true);
         require BASE_PATH . '/views/admin/layout/header.php';
         require BASE_PATH . '/views/admin/' . $__view . '.php';
         require BASE_PATH . '/views/admin/layout/footer.php';

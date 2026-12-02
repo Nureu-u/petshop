@@ -43,6 +43,8 @@ foreach ($petcats as $pc) {
 }
 $fmtBest = fn($k) => url('admin/dashboard', ['p' => $period, 'best' => $k]);
 ?>
+<?php /* Boc toan bo noi dung de tu cap nhat so lieu moi 3 giay (xem doan script o cuoi file) */ ?>
+<div id="dash-live" style="display:contents">
 <?php /* ----- KHOI 1: Tieu de trang va nut hanh dong ----- */ ?>
 <div class="top">
     <div>
@@ -207,3 +209,33 @@ $fmtBest = fn($k) => url('admin/dashboard', ['p' => $period, 'best' => $k]);
         </div>
     </div>
 </div>
+</div>
+
+<?php /* ----- TU CAP NHAT SO LIEU: moi 3 giay hoi lai chinh trang nay, neu co so moi thi thay noi dung (khong tai lai trang) ----- */ ?>
+<script>
+(function () {
+    var INTERVAL = 3000;            // 3 giay; muon nhanh/cham hon thi sua so nay
+    var box = document.getElementById('dash-live');
+    var busy = false;
+    if (!box || !window.fetch || !window.DOMParser) { return; }
+
+    function refresh() {
+        if (busy || document.hidden) { return; }   // dang hoi do hoac dang o tab khac thi bo qua
+        busy = true;
+        fetch(window.location.href, { credentials: 'same-origin', cache: 'no-store' })
+            .then(function (r) { return r.ok ? r.text() : ''; })
+            .then(function (html) {
+                if (!html) { return; }
+                var doc = new DOMParser().parseFromString(html, 'text/html');
+                var fresh = doc.getElementById('dash-live');
+                // khong co khung (vi du bi dang xuat, ve trang dang nhap) thi thoi, khong thay gi
+                if (fresh && fresh.innerHTML !== box.innerHTML) {
+                    box.innerHTML = fresh.innerHTML;
+                }
+            })
+            .catch(function () {})
+            .then(function () { busy = false; });
+    }
+    setInterval(refresh, INTERVAL);
+})();
+</script>
