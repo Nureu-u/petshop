@@ -35,8 +35,9 @@ final class CheckoutController
 
         $subtotal = Cart::subtotal($cartItems);
         $shippingFee = Order::shippingFee();
+        $coupons = CouponList::forCheckout($uid, $subtotal);
         $title = 'Thanh toán';
-        view('checkout/index', compact('user', 'cartItems', 'subtotal', 'shippingFee', 'title'));
+        view('checkout/index', compact('user', 'cartItems', 'subtotal', 'shippingFee', 'coupons', 'title'));
     }
 
     /** POST ajax: xem trước mã giảm giá. Số tiền thật vẫn được tính lại khi tạo đơn. */

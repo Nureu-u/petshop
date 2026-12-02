@@ -140,6 +140,24 @@ $totalAmount = $subtotal + $shippingFee;
                 <p id="couponFeedback" class="text-[11px] font-semibold text-mutedBrown">
                     Nhập mã khuyến mãi nếu có để được giảm giá đơn hàng.
                 </p>
+
+                <?php if (!empty($coupons)): ?>
+                    <p class="text-[11px] font-bold text-espresso pt-1">Mã dành cho bạn (chọn 1 mã)</p>
+                    <div id="couponList" class="space-y-1.5 max-h-44 overflow-y-auto">
+                        <?php foreach ($coupons as $cp): ?>
+                            <button type="button" data-code="<?= e($cp['code']) ?>" onclick="pickCoupon(this)"
+                                    <?= $cp['ok'] ? '' : 'disabled' ?>
+                                    class="w-full text-left px-3 py-2 rounded-lg bg-white border border-stoneWarm text-xs transition <?= $cp['ok'] ? 'hover:border-coral' : 'opacity-50 cursor-not-allowed' ?>">
+                                <span class="font-mono-code font-bold text-coral"><?= e($cp['code']) ?></span>
+                                <span class="font-semibold text-espresso"> - <?= e($cp['title']) ?></span>
+                                <span class="block text-[11px] text-mutedBrown">
+                                    <?= $cp['min'] > 0 ? 'Đơn từ ' . e(format_price($cp['min'])) . ' · ' : '' ?>HSD <?= e($cp['expires']) ?>
+                                    <?php if (!$cp['ok']): ?> · <?= e($cp['note']) ?><?php endif; ?>
+                                </span>
+                            </button>
+                        <?php endforeach; ?>
+                    </div>
+                <?php endif; ?>
             </div>
 
             <!-- Chi tiết tổng tiền thanh toán -->
@@ -179,6 +197,22 @@ const CHK_COUPON_URL = <?= json_encode(url('checkout/coupon')) ?>;
 
 function formatVND(n) {
     return Number(n || 0).toLocaleString('vi-VN') + ' ₫';
+}
+
+// Bấm vào một mã trong danh sách: điền vào ô và áp dụng. Bấm lại mã đang chọn thì bỏ mã.
+function pickCoupon(btn) {
+    const input = document.getElementById('couponInput');
+    const selected = btn.classList.contains('border-coral');
+    document.querySelectorAll('#couponList button').forEach(function (b) {
+        b.classList.remove('border-coral', 'bg-orange-50');
+    });
+    if (selected) {
+        input.value = '';
+    } else {
+        input.value = btn.dataset.code;
+        btn.classList.add('border-coral', 'bg-orange-50');
+    }
+    applyCouponCode();
 }
 
 // Kiểm tra mã giảm giá và tính lại tổng tiền thanh toán qua AJAX
